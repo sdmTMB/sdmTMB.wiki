@@ -1,9 +1,14 @@
-# INLA
+# General
+[Wikle et al. 2019: Spatio-Temporal Statistics with R](https://spacetimewithr.org/)
+
+[Bolker et al. 2021: GLMM FAQ](https://bbolker.github.io/mixedmodels-misc/glmmFAQ.html)
+
+## INLA
 [R-INLA website](https://www.r-inla.org)
 
 [INLA source code](https://github.com/hrue/r-inla)
 
-## Tutorials and Examples
+### Tutorials and Examples
 
 [List of useful links from r-inla.org](https://www.r-inla.org/examples-tutorials)
 
@@ -15,7 +20,7 @@
 
 [A primer on crashing INLA models](https://avianecologist.com/2018/05/25/a-primer-on-crashing-inla-models/)
 
-## Key literature
+### Key literature
 [Harvard and Rue 2015](https://www.jstatsoft.org/index.php/jss/article/view/v063i19/v63i19.pdf)
 
 [Blangiardo and Cameletti 2015](https://sites.google.com/a/r-inla.org/stbook/)
