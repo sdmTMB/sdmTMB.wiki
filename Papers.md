@@ -1,0 +1,17 @@
+Thompson, P.L., Nephin, J., Davies, S.C., Park, A.E., Lyons, D.A., Rooper, C.N., Pena, M.A., Christian, J.R., Hunter, K.L., Rubidge, E., and Holdsworth, A.M. 2022. Groundfish biodiversity change in northeast Pacific waters under projected warming and deoxygenation. bioRxiv 2022.05.04.490690. https://doi.org/10.1101/2022.05.04.490690.
+
+Anderson, S.C., E.J. Ward, P.A. English, L.A.K. Barnett. 2022. sdmTMB: an R package for fast, flexible, and user-friendly generalized linear mixed effects models with spatial and spatiotemporal random fields. bioRxiv 2022.03.24.485545. https://doi.org/10.1101/2022.03.24.485545.
+
+Lindmark, M., S.C. Anderson, M. Gogina, M. Casini. 2022. Evaluating drivers of spatiotemporal individual condition of a bottom-associated marine fish. bioRxiv 2022.04.19.488709. https://doi.org/10.1101/2022.04.19.488709.
+
+Essington, T.E. S.C. Anderson, L.A.K. Barnett, H.M. Berger, S.A. Siedlecki, E.J. Ward. 2022. Advancing statistical models to reveal the effect of dissolved oxygen on the spatial distribution of marine taxa using thresholds and a physiologically based index. In press at Ecography. https://doi.org/10.1111/ecog.06249.
+
+Thompson, P.L., S.C. Anderson, J. Nephin, D.R. Haggarty, M. Angelica Peña, P.A. English, K.S.P. Gale, E. Rubidge. 2022. Disentangling the impacts of environmental change and commercial fishing on demersal fish biodiversity in a northeast Pacific ecosystem. In press at Marine Ecology Progress Series. https://doi.org/10.3354/meps14034.
+
+Commander, C.J.C, L.A.K. Barnett, E.J. Ward, S.C. Anderson, T.E. Essington. 2022. The shadow model: how and why small choices in spatially explicit species distribution models affect predictions. PeerJ 10: e12783. https://doi.org/10.7717/peerj.12783.
+
+English, P., E.J. Ward, C.N. Rooper, R.E. Forrest, L.A. Rogers, K.L. Hunter, A.M. Edwards, B.M. Connors, S.C. Anderson. 2021. Contrasting climate velocity impacts in warm and cool locations show that effects of marine warming are worse in already warmer temperate waters. Fish and Fisheries. 23(1) 239–255. https://doi.org/10.1111/faf.12613. Open access preprint: https://doi.org/10.32942/osf.io/b87ng.
+
+Evans R., P.A. English , S.C. Anderson, S. Gauthier, C.L.K. Robinson. Factors affecting the seasonal distribution and biomass of E. pacifica and T. spinifera along the Pacific coast of Canada: A spatiotemporal modelling approach. 2021. PLOS ONE. 2021 May 14;16(5):e0249818. https://doi.org/10.1371/journal.pone.0249818.
+
+Barnett, L.A.K., E.J. Ward, S.C. Anderson. 2021. Improving estimates of species distribution change by incorporating local trends. Ecography. 44: 427–439. https://doi.org/10.1111/ecog.05176.
