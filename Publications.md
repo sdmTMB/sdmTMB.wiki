@@ -15,3 +15,5 @@ English, P., E.J. Ward, C.N. Rooper, R.E. Forrest, L.A. Rogers, K.L. Hunter, A.M
 Evans R., P.A. English , S.C. Anderson, S. Gauthier, C.L.K. Robinson. Factors affecting the seasonal distribution and biomass of E. pacifica and T. spinifera along the Pacific coast of Canada: A spatiotemporal modelling approach. 2021. PLOS ONE. 2021 May 14;16(5):e0249818. https://doi.org/10.1371/journal.pone.0249818.
 
 Barnett, L.A.K., E.J. Ward, S.C. Anderson. 2021. Improving estimates of species distribution change by incorporating local trends. Ecography. 44: 427–439. https://doi.org/10.1111/ecog.05176.
+
+Anderson, S.C., E.A. Keppel, A.M. Edwards, 2019. A reproducible data synopsis for over 100 species of British Columbia groundfish. DFO Can. Sci. Advis. Sec. Res. Doc. 2019/041. vii + 321 p. [URL](http://www.dfo-mpo.gc.ca/csas-sccs/Publications/ResDocs-DocRech/2019/2019_041-eng.html)
