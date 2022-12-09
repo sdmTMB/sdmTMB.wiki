@@ -4,6 +4,8 @@ Brodie, S., Smith, J.A., Muhling, B.A., Barnett, L.A., Carroll, G., Fiedler, P.,
 
 Thompson, P.L., Nephin, J., Davies, S.C., Park, A.E., Lyons, D.A., Rooper, C.N., Pena, M.A., Christian, J.R., Hunter, K.L., Rubidge, E., and Holdsworth, A.M. 2022. Groundfish biodiversity change in northeast Pacific waters under projected warming and deoxygenation. bioRxiv 2022.05.04.490690. https://doi.org/10.1101/2022.05.04.490690.
 
+Ward, E.J., Barnett, L.A., Anderson, S.C., Commander, C.J. and Essington, T.E., 2022. Incorporating non-stationary spatial variability into dynamic species distribution models. ICES Journal of Marine Science, 79(9), pp.2422-2429. https://doi.org/10.1093/icesjms/fsac179
+
 Anderson, S.C., E.J. Ward, P.A. English, L.A.K. Barnett. 2022. sdmTMB: an R package for fast, flexible, and user-friendly generalized linear mixed effects models with spatial and spatiotemporal random fields. bioRxiv 2022.03.24.485545. https://doi.org/10.1101/2022.03.24.485545.
 
 Lindmark, M., S.C. Anderson, M. Gogina, M. Casini. 2022. Evaluating drivers of spatiotemporal individual condition of a bottom-associated marine fish. bioRxiv 2022.04.19.488709. https://doi.org/10.1101/2022.04.19.488709.
