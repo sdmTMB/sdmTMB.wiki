@@ -6,8 +6,6 @@ Lindmark, M., S.C. Anderson, M. Gogina, M. Casini. 2022. Evaluating drivers of s
 
 Essington, T.E. S.C. Anderson, L.A.K. Barnett, H.M. Berger, S.A. Siedlecki, E.J. Ward. 2022. Advancing statistical models to reveal the effect of dissolved oxygen on the spatial distribution of marine taxa using thresholds and a physiologically based index. In press at Ecography. https://doi.org/10.1111/ecog.06249.
 
-Thompson, P.L., S.C. Anderson, J. Nephin, D.R. Haggarty, M. Angelica Peña, P.A. English, K.S.P. Gale, E. Rubidge. 2022. Disentangling the impacts of environmental change and commercial fishing on demersal fish biodiversity in a northeast Pacific ecosystem. In press at Marine Ecology Progress Series. https://doi.org/10.3354/meps14034.
-
 Commander, C.J.C, L.A.K. Barnett, E.J. Ward, S.C. Anderson, T.E. Essington. 2022. The shadow model: how and why small choices in spatially explicit species distribution models affect predictions. PeerJ 10: e12783. https://doi.org/10.7717/peerj.12783.
 
 English, P., E.J. Ward, C.N. Rooper, R.E. Forrest, L.A. Rogers, K.L. Hunter, A.M. Edwards, B.M. Connors, S.C. Anderson. 2021. Contrasting climate velocity impacts in warm and cool locations show that effects of marine warming are worse in already warmer temperate waters. Fish and Fisheries. 23(1) 239–255. https://doi.org/10.1111/faf.12613. Open access preprint: https://doi.org/10.32942/osf.io/b87ng.
