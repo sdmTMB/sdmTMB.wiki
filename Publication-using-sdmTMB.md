@@ -29,6 +29,6 @@ Evans R., P.A. English , S.C. Anderson, S. Gauthier, C.L.K. Robinson. Factors af
 
 Barnett, L.A.K., E.J. Ward, S.C. Anderson. 2021. Improving estimates of species distribution change by incorporating local trends. Ecography. 44: 427–439. https://doi.org/10.1111/ecog.05176.
 
-Haggarty D.R., Q.C. Huynh, R.E. Forrest, S.C. Anderson, M.J. Bresch, E.A. Keppel. 2020. Evaluation of potential rebuilding strategies for Inside Yelloweye Rockfish (*Sebastes ruberrimus*) in British Columbia. In Press as a DFO Can. Sci. Advis. Sec. Res. Doc.
+Haggarty D.R., Q.C. Huynh, R.E. Forrest, S.C. Anderson, M.J. Bresch, E.A. Keppel. 2020. Evaluation of potential rebuilding strategies for Inside Yelloweye Rockfish (*Sebastes ruberrimus*) in British Columbia. In Press as a DFO Can. Sci. Advis. Sec. Res. Doc. https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ResDocs-DocRech/2021/2021_008-eng.html
 
-Anderson, S.C., E.A. Keppel, A.M. Edwards. 2019. A reproducible data synopsis for over 100 species of British Columbia groundfish. DFO Can. Sci. Advis. Sec. Res. Doc. 2019/041. vii + 321 p. [URL](http://www.dfo-mpo.gc.ca/csas-sccs/Publications/ResDocs-DocRech/2019/2019_041-eng.html)
+Anderson, S.C., E.A. Keppel, A.M. Edwards. 2019. A reproducible data synopsis for over 100 species of British Columbia groundfish. DFO Can. Sci. Advis. Sec. Res. Doc. 2019/041. vii + 321 p. http://www.dfo-mpo.gc.ca/csas-sccs/Publications/ResDocs-DocRech/2019/2019_041-eng.html
