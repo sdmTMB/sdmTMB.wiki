@@ -1,11 +1,11 @@
 Thompson, P.L., Rooper, C.N., Nephin, J., Park, A.E., Christian, J.R., Davies, S.C., Hunter, K., Lyons, D.A., Peña, M.A., Proudfoot, B., Rubidge, E.M., and Holdsworth, A.M. 2023. Response of Pacific halibut (*Hippoglossus stenolepis*) to future climate scenarios in the Northeast Pacific Ocean. Fisheries Research 258: 106540. https://doi.org/10.1016/j.fishres.2022.106540
 
 Bugaj, M., 2022. Species distribution and abundance of Bering Sea tunicates with implications for
-coastal food security. WWU MSc thesis. https://cedar.wwu.edu/wwuet/1148 
+coastal food security. MSc thesis. Western Washington University. https://cedar.wwu.edu/wwuet/1148 
 
 Thompson, P.L., Anderson, S.C., Nephin, J., Robb, C.K., Proudfoot, B., Park, A.E., Haggarty, D.R., and Rubidge, E.M. 2022. Integrating trawl and longline surveys across British Columbia improves groundfish distribution predictions. Can. J. Fish. Aquat. Sci. https://doi.org/10.1139/cjfas-2022-0108
 
-Latour, R.J., Gartland, J. and Peterson, C.D., 2022. Ontogenetic niche structure and partitioning of immature sandbar sharks within the Chesapeake Bay nursery. Marine Biology, 169(6), pp.1-17. https://doi.org/10.1007/s00227-022-04066-3
+Latour, R.J., Gartland, J. and Peterson, C.D. 2022. Ontogenetic niche structure and partitioning of immature sandbar sharks within the Chesapeake Bay nursery. Marine Biology, 169(6), pp.1-17. https://doi.org/10.1007/s00227-022-04066-3
 
 Brodie, S., Smith, J.A., Muhling, B.A., Barnett, L.A., Carroll, G., Fiedler, P., Bograd, S.J., Hazen, E.L., Jacox, M.G., Andrews, K.S. and Barnes, C.L., 2022. Recommendations for quantifying and reducing uncertainty in climate projections of species distributions. Global Change Biology, 28(22), pp.6586-6601. https://doi.org/10.1111/gcb.16371
 
