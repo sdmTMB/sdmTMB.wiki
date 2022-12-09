@@ -1,4 +1,6 @@
-Brodie, S., Smith, J.A., Muhling, B.A., Barnett, L.A., Carroll, G., Fiedler, P., Bograd, S.J., Hazen, E.L., Jacox, M.G., Andrews, K.S. and Barnes, C.L., 2022. Recommendations for quantifying and reducing uncertainty in climate projections of species distributions. Global Change Biology, 28(22), pp.6586-6601.
+Latour, R.J., Gartland, J. and Peterson, C.D., 2022. Ontogenetic niche structure and partitioning of immature sandbar sharks within the Chesapeake Bay nursery. Marine Biology, 169(6), pp.1-17. https://doi.org/10.1007/s00227-022-04066-3
+
+Brodie, S., Smith, J.A., Muhling, B.A., Barnett, L.A., Carroll, G., Fiedler, P., Bograd, S.J., Hazen, E.L., Jacox, M.G., Andrews, K.S. and Barnes, C.L., 2022. Recommendations for quantifying and reducing uncertainty in climate projections of species distributions. Global Change Biology, 28(22), pp.6586-6601. https://doi.org/10.1111/gcb.16371
 
 Thompson, P.L., Nephin, J., Davies, S.C., Park, A.E., Lyons, D.A., Rooper, C.N., Pena, M.A., Christian, J.R., Hunter, K.L., Rubidge, E., and Holdsworth, A.M. 2022. Groundfish biodiversity change in northeast Pacific waters under projected warming and deoxygenation. bioRxiv 2022.05.04.490690. https://doi.org/10.1101/2022.05.04.490690.
 
