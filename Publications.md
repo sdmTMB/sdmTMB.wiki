@@ -1,3 +1,6 @@
+Bugaj, M., 2022. Species distribution and abundance of Bering Sea tunicates with implications for
+coastal food security. WWU MSc thesis. https://cedar.wwu.edu/wwuet/1148 
+
 Latour, R.J., Gartland, J. and Peterson, C.D., 2022. Ontogenetic niche structure and partitioning of immature sandbar sharks within the Chesapeake Bay nursery. Marine Biology, 169(6), pp.1-17. https://doi.org/10.1007/s00227-022-04066-3
 
 Brodie, S., Smith, J.A., Muhling, B.A., Barnett, L.A., Carroll, G., Fiedler, P., Bograd, S.J., Hazen, E.L., Jacox, M.G., Andrews, K.S. and Barnes, C.L., 2022. Recommendations for quantifying and reducing uncertainty in climate projections of species distributions. Global Change Biology, 28(22), pp.6586-6601. https://doi.org/10.1111/gcb.16371
