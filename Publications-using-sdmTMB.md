@@ -1,3 +1,7 @@
+ICES. 2022. Benchmark workshop on Pandalus stocks (WKPRAWN). ICES Scientific Reports https://doi.org/10.17895/ices.pub.19714204.v1.
+
+NAFO. 2022. Report of the Scientific Council Meeting. NAFO Scientific Council Studies, Serial No. N7322(22/18). https://www.nafo.int/Portals/0/PDFs/sc/2022/scs22-18.pdf
+
 Thompson, P.L., Rooper, C.N., Nephin, J., Park, A.E., Christian, J.R., Davies, S.C., Hunter, K., Lyons, D.A., Peña, M.A., Proudfoot, B., Rubidge, E.M., and Holdsworth, A.M. 2023. Response of Pacific halibut (*Hippoglossus stenolepis*) to future climate scenarios in the Northeast Pacific Ocean. Fisheries Research 258: 106540. https://doi.org/10.1016/j.fishres.2022.106540
 
 Bugaj, M., 2022. Species distribution and abundance of Bering Sea tunicates with implications for
@@ -29,6 +33,6 @@ Evans R., P.A. English , S.C. Anderson, S. Gauthier, C.L.K. Robinson. Factors af
 
 Barnett, L.A.K., E.J. Ward, S.C. Anderson. 2021. Improving estimates of species distribution change by incorporating local trends. Ecography. 44: 427–439. https://doi.org/10.1111/ecog.05176.
 
-Haggarty D.R., Q.C. Huynh, R.E. Forrest, S.C. Anderson, M.J. Bresch, E.A. Keppel. 2020. Evaluation of potential rebuilding strategies for Inside Yelloweye Rockfish (*Sebastes ruberrimus*) in British Columbia. In Press as a DFO Can. Sci. Advis. Sec. Res. Doc. https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ResDocs-DocRech/2021/2021_008-eng.html
+Haggarty D.R., Q.C. Huynh, R.E. Forrest, S.C. Anderson, M.J. Bresch, E.A. Keppel. 2020. Evaluation of potential rebuilding strategies for Inside Yelloweye Rockfish (*Sebastes ruberrimus*) in British Columbia. DFO Can. Sci. Advis. Sec. Res. Doc. 2021/008. vi + 139 p. https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ResDocs-DocRech/2021/2021_008-eng.html
 
 Anderson, S.C., E.A. Keppel, A.M. Edwards. 2019. A reproducible data synopsis for over 100 species of British Columbia groundfish. DFO Can. Sci. Advis. Sec. Res. Doc. 2019/041. vii + 321 p. http://www.dfo-mpo.gc.ca/csas-sccs/Publications/ResDocs-DocRech/2019/2019_041-eng.html
