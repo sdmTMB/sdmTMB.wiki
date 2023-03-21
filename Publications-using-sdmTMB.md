@@ -31,10 +31,12 @@ English, P., E.J. Ward, C.N. Rooper, R.E. Forrest, L.A. Rogers, K.L. Hunter, A.M
 
 Evans R., P.A. English , S.C. Anderson, S. Gauthier, C.L.K. Robinson. Factors affecting the seasonal distribution and biomass of E. pacifica and T. spinifera along the Pacific coast of Canada: A spatiotemporal modelling approach. 2021. PLOS ONE. 2021 May 14;16(5):e0249818. https://doi.org/10.1371/journal.pone.0249818.
 
-Katzenberger, J. Habitat use and population viability of the Red Kite (*Milvus milvus*) in Germany. 2021. PhD Thesis. Georg-August-Universität Göttingen. ([Research Gate URL](https://www.researchgate.net/publication/351838452_Habitat_use_and_population_viability_of_the_Red_Kite_Milvus_milvus_in_Germany))
+Katzenberger, J. 2021. Habitat use and population viability of the Red Kite (*Milvus milvus*) in Germany. PhD Thesis. Georg-August-Universität Göttingen. [[Research Gate URL](https://www.researchgate.net/publication/351838452_Habitat_use_and_population_viability_of_the_Red_Kite_Milvus_milvus_in_Germany)]
 
 Barnett, L.A.K., E.J. Ward, S.C. Anderson. 2021. Improving estimates of species distribution change by incorporating local trends. Ecography. 44: 427–439. https://doi.org/10.1111/ecog.05176.
 
 Haggarty D.R., Q.C. Huynh, R.E. Forrest, S.C. Anderson, M.J. Bresch, E.A. Keppel. 2020. Evaluation of potential rebuilding strategies for Inside Yelloweye Rockfish (*Sebastes ruberrimus*) in British Columbia. DFO Can. Sci. Advis. Sec. Res. Doc. 2021/008. vi + 139 p. https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ResDocs-DocRech/2021/2021_008-eng.html
+
+Katzenberger, J. 2019. Modelling distribution and habitat suitability for the Red Kite *Milvus milvus* in Germany. Vogelwelt 139: 117–128. [[PDF](https://www.rotmilan.org/wordpress/wp-content/uploads/2019/11/2019_Vogelwelt_Jakob-Katzenberger_Verbreitungsbestimmende-Faktoren-und-Habitateignung-f%C3%BCr-den-Rotmilan-Milvus-milvus-in-Deutschland.pdf)]
 
 Anderson, S.C., E.A. Keppel, A.M. Edwards. 2019. A reproducible data synopsis for over 100 species of British Columbia groundfish. DFO Can. Sci. Advis. Sec. Res. Doc. 2019/041. vii + 321 p. http://www.dfo-mpo.gc.ca/csas-sccs/Publications/ResDocs-DocRech/2019/2019_041-eng.html
