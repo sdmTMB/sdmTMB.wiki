@@ -1,3 +1,5 @@
+Hebert, N. 2023. A Comparison of Spatio-temporal Species Distribution Modelling Frameworks Using *Cucumaria frondosa* as a Case Study. MSc thesis. http://hdl.handle.net/10222/82354
+
 ICES. 2022. Benchmark workshop on Pandalus stocks (WKPRAWN). ICES Scientific Reports https://doi.org/10.17895/ices.pub.19714204.v1.
 
 NAFO. 2022. Report of the Scientific Council Meeting. NAFO Scientific Council Studies, Serial No. N7322(22/18). https://www.nafo.int/Portals/0/PDFs/sc/2022/scs22-18.pdf
