@@ -1,3 +1,5 @@
+Ohyama, L., Booher, D.B., and King, J.R. (n.d.). Ecological traits of social insects: Colony, queen and worker size relationships reveal a nexus trait with broad ecological relevance. Functional Ecology n/a(n/a). doi:[10.1111/1365-2435.14355](https://doi.org/10.1111/1365-2435.14355).
+
 Stompe, D.K., Moyle, P.B., Oken, K.L., Hobbs, J.A., and Durand, J.R. 2023. A spatiotemporal history of key pelagic fish species in the San Francisco Estuary, CA. Estuaries and Coasts. https://doi.org/10.1007/s12237-023-01189-8
 
 Hebert, N. 2023. A Comparison of Spatio-temporal Species Distribution Modelling Frameworks Using *Cucumaria frondosa* as a Case Study. MSc thesis. http://hdl.handle.net/10222/82354
