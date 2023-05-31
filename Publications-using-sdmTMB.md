@@ -1,3 +1,5 @@
+Huynh, Q.C., and Carruthers, T. 2020. Development of Spatial Operating Models to Test Survey Design and Calibrate a New Survey Index for Northwest Atlantic Fisheries Organization Subarea 0+1 (offshore) Greenland Halibut (*Reinhardtius hippoglossoides*). DFO Can. Sci. Advis. Sec. Res. Doc. 2023/038. https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ResDocs-DocRech/2023/2023_038-eng.html
+
 Thompson, P.L., Nephin, J., Davies, S.C., Park, A.E., Lyons, D.A., Rooper, C.N., Angelica Peña, M., Christian, J.R., Hunter, K.L., Rubidge, E., and Holdsworth, A.M. 2023. Groundfish biodiversity change in northeastern Pacific waters under projected warming and deoxygenation. Philosophical Transactions of the Royal Society B: Biological Sciences 378(1881): 20220191. Royal Society. doi:[10.1098/rstb.2022.0191](https://doi.org/10.1098/rstb.2022.0191).
 
 Ohyama, L., Booher, D.B., and King, J.R. 2023. Ecological traits of social insects: Colony, queen and worker size relationships reveal a nexus trait with broad ecological relevance. Functional Ecology n/a(n/a). doi:[10.1111/1365-2435.14355](https://doi.org/10.1111/1365-2435.14355).
