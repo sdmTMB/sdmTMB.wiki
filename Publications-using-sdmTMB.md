@@ -1,8 +1,10 @@
+Stokkeland, M.M.. 2023. Improved Stock Estimation for Iceland Scallops (*Chlamys Islandica*) in the Svalbard Area. MSc Thesis. University of Bergen. [URL](https://bora.uib.no/bora-xmlui/bitstream/handle/11250/3072132/Master_thesis_Mimi_Maria-Stokkeland_01-06-23.pdf)
+
 Huynh, Q.C., and Carruthers, T. 2023. Development of Spatial Operating Models to Test Survey Design and Calibrate a New Survey Index for Northwest Atlantic Fisheries Organization Subarea 0+1 (offshore) Greenland Halibut (*Reinhardtius hippoglossoides*). DFO Can. Sci. Advis. Sec. Res. Doc. 2023/038. https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ResDocs-DocRech/2023/2023_038-eng.html
 
 Thompson, P.L., Nephin, J., Davies, S.C., Park, A.E., Lyons, D.A., Rooper, C.N., Angelica Peña, M., Christian, J.R., Hunter, K.L., Rubidge, E., and Holdsworth, A.M. 2023. Groundfish biodiversity change in northeastern Pacific waters under projected warming and deoxygenation. Philosophical Transactions of the Royal Society B: Biological Sciences 378(1881): 20220191. Royal Society. doi:[10.1098/rstb.2022.0191](https://doi.org/10.1098/rstb.2022.0191).
 
-Ohyama, L., Booher, D.B., and King, J.R. 2023. Ecological traits of social insects: Colony, queen and worker size relationships reveal a nexus trait with broad ecological relevance. Functional Ecology n/a(n/a). doi:[10.1111/1365-2435.14355](https://doi.org/10.1111/1365-2435.14355).
+Ohyama, L., Booher, D.B., and King, J.R. 2023. Ecological traits of social insects: Colony, queen and worker size relationships reveal a nexus trait with broad ecological relevance. Functional Ecology. In press. doi:[10.1111/1365-2435.14355](https://doi.org/10.1111/1365-2435.14355).
 
 Stompe, D.K., Moyle, P.B., Oken, K.L., Hobbs, J.A., and Durand, J.R. 2023. A spatiotemporal history of key pelagic fish species in the San Francisco Estuary, CA. Estuaries and Coasts. https://doi.org/10.1007/s12237-023-01189-8
 
