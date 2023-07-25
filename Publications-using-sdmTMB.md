@@ -1,4 +1,6 @@
-Stokkeland, M.M.. 2023. Improved Stock Estimation for Iceland Scallops (*Chlamys Islandica*) in the Svalbard Area. MSc Thesis. University of Bergen. [URL](https://bora.uib.no/bora-xmlui/bitstream/handle/11250/3072132/Master_thesis_Mimi_Maria-Stokkeland_01-06-23.pdf)
+Kochprapa, P., Savini, C., Ngoprasert, D., Savini, T., and Gale, G.A. 2023. Spatio-temporal dynamics of human−elephant conflict in a valley of pineapple plantations. Integrative Conservation. In press. doi:[10.1002/inc3.23](https://doi.org/10.1002/inc3.23).
+
+Stokkeland, M.M. 2023. Improved Stock Estimation for Iceland Scallops (*Chlamys Islandica*) in the Svalbard Area. MSc Thesis. University of Bergen. [URL](https://bora.uib.no/bora-xmlui/bitstream/handle/11250/3072132/Master_thesis_Mimi_Maria-Stokkeland_01-06-23.pdf)
 
 Evans, R., English, P.A., Gauthier, S., and Robinson, C.L.K. 2023. Quantifying the effects of extreme events and oceanographic variability on the spatiotemporal biomass and distribution of two key euphausiid prey species. Frontiers in Marine Science. 10. doi:[10.3389/fmars.2023.1031485](https://doi.org/10.3389/fmars.2023.1031485).
 
