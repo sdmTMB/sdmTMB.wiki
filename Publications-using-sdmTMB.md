@@ -1,3 +1,5 @@
+Freshwater, C., Duguid, W., Juanes, F., and McKinnell, S. 2023. A century-long time series reveals large declines and greater synchrony in Nass River sockeye salmon size-at-age. Can. J. Fish. Aquat. Sci. 80(7): 1098–1109. doi:[10.1139/cjfas-2022-0259](https://doi.org/10.1139/cjfas-2022-0259).
+
 Kochprapa, P., Savini, C., Ngoprasert, D., Savini, T., and Gale, G.A. 2023. Spatio-temporal dynamics of human−elephant conflict in a valley of pineapple plantations. Integrative Conservation. In press. doi:[10.1002/inc3.23](https://doi.org/10.1002/inc3.23).
 
 Stokkeland, M.M. 2023. Improved Stock Estimation for Iceland Scallops (*Chlamys Islandica*) in the Svalbard Area. MSc Thesis. University of Bergen. [URL](https://bora.uib.no/bora-xmlui/bitstream/handle/11250/3072132/Master_thesis_Mimi_Maria-Stokkeland_01-06-23.pdf)
