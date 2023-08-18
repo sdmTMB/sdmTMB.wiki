@@ -1,3 +1,5 @@
+Liu, O.R., Ward, E.J., Anderson, S.C., Andrews, K.S., Barnett, L.A.K., Brodie, S., Carroll, G., Fiechter, J., Haltuch, M.A., Harvey, C.J., Hazen, E.L., Hernvann, P.-Y., Jacox, M., Kaplan, I.C., Matson, S., Norman, K., Pozo Buil, M., Selden, R.L., Shelton, A., and Samhouri, J.F. 2023. Species redistribution creates unequal outcomes for multispecies fisheries under projected climate change. Science Advances 9(33): eadg5468. doi:[10.1126/sciadv.adg5468](https://doi.org/10.1126/sciadv.adg5468).
+
 Freshwater, C., Duguid, W., Juanes, F., and McKinnell, S. 2023. A century-long time series reveals large declines and greater synchrony in Nass River sockeye salmon size-at-age. Can. J. Fish. Aquat. Sci. 80(7): 1098–1109. doi:[10.1139/cjfas-2022-0259](https://doi.org/10.1139/cjfas-2022-0259).
 
 Kochprapa, P., Savini, C., Ngoprasert, D., Savini, T., and Gale, G.A. 2023. Spatio-temporal dynamics of human−elephant conflict in a valley of pineapple plantations. Integrative Conservation. In press. doi:[10.1002/inc3.23](https://doi.org/10.1002/inc3.23).
