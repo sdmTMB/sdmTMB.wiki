@@ -1,3 +1,9 @@
+Barbato, M., Zampieri, C., D’Acunto, S., Pennino, M.G., Barausse, A., and Mazzoldi, C. 2023. Too young to die: Mapping nursery areas for early juveniles of the endangered sandbar shark ( Carcharhinus plumbeus ) to inform conservation in the Mediterranean Sea. Journal of Applied Ecology: 1365-2664.14494. doi:[10.1111/1365-2664.14494](https://doi.org/10.1111/1365-2664.14494).
+
+Monteiro, G.M., Djogbénou, L.S., Donnelly, M.J., and Sedda, L. 2023. Development and deployment of improved Anopheles gambiae s.l. field surveillance by adaptive spatial sampling design. preprint, Ecology. doi:[10.1101/2023.06.16.545360](https://doi.org/10.1101/2023.06.16.545360).
+
+Vogel, E.F., Skalmerud, S., Biuw, M., Blanchet, M.-A., Kleivane, L., Skaret, G., Øien, N., and Rikardsen, A. 2023. Foraging movements of humpback whales relate to the lateral and vertical distribution of capelin in the Barents Sea. Front. Mar. Sci. 10: 1254761. doi:[10.3389/fmars.2023.1254761](https://doi.org/10.3389/fmars.2023.1254761).
+
 Liu, O.R., Ward, E.J., Anderson, S.C., Andrews, K.S., Barnett, L.A.K., Brodie, S., Carroll, G., Fiechter, J., Haltuch, M.A., Harvey, C.J., Hazen, E.L., Hernvann, P.-Y., Jacox, M., Kaplan, I.C., Matson, S., Norman, K., Pozo Buil, M., Selden, R.L., Shelton, A., and Samhouri, J.F. 2023. Species redistribution creates unequal outcomes for multispecies fisheries under projected climate change. Science Advances 9(33): eadg5468. doi:[10.1126/sciadv.adg5468](https://doi.org/10.1126/sciadv.adg5468).
 
 Freshwater, C., Duguid, W., Juanes, F., and McKinnell, S. 2023. A century-long time series reveals large declines and greater synchrony in Nass River sockeye salmon size-at-age. Can. J. Fish. Aquat. Sci. 80(7): 1098–1109. doi:[10.1139/cjfas-2022-0259](https://doi.org/10.1139/cjfas-2022-0259).
