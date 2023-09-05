@@ -1,6 +1,6 @@
-Barbato, M., Zampieri, C., D’Acunto, S., Pennino, M.G., Barausse, A., and Mazzoldi, C. 2023. Too young to die: Mapping nursery areas for early juveniles of the endangered sandbar shark ( Carcharhinus plumbeus ) to inform conservation in the Mediterranean Sea. Journal of Applied Ecology: 1365-2664.14494. doi:[10.1111/1365-2664.14494](https://doi.org/10.1111/1365-2664.14494).
+Barbato, M., Zampieri, C., D’Acunto, S., Pennino, M.G., Barausse, A., and Mazzoldi, C. 2023. Too young to die: Mapping nursery areas for early juveniles of the endangered sandbar shark (*Carcharhinus plumbeus*) to inform conservation in the Mediterranean Sea. Journal of Applied Ecology: 1365-2664.14494. doi:[10.1111/1365-2664.14494](https://doi.org/10.1111/1365-2664.14494).
 
-Monteiro, G.M., Djogbénou, L.S., Donnelly, M.J., and Sedda, L. 2023. Development and deployment of improved Anopheles gambiae s.l. field surveillance by adaptive spatial sampling design. preprint, Ecology. doi:[10.1101/2023.06.16.545360](https://doi.org/10.1101/2023.06.16.545360).
+Monteiro, G.M., Djogbénou, L.S., Donnelly, M.J., and Sedda, L. 2023. Development and deployment of improved *Anopheles gambiae* s.l. field surveillance by adaptive spatial sampling design. bioRxiv 2023.06.16.545360; doi: https://doi.org/10.1101/2023.06.16.545360
 
 Vogel, E.F., Skalmerud, S., Biuw, M., Blanchet, M.-A., Kleivane, L., Skaret, G., Øien, N., and Rikardsen, A. 2023. Foraging movements of humpback whales relate to the lateral and vertical distribution of capelin in the Barents Sea. Front. Mar. Sci. 10: 1254761. doi:[10.3389/fmars.2023.1254761](https://doi.org/10.3389/fmars.2023.1254761).
 
