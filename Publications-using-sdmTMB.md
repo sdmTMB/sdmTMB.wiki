@@ -1,3 +1,5 @@
+Morant, J., Arrondo, E., Sánchez-Zapata, J.A., Donázar, J.A., Margalida, A., Carrete, M., Blanco, G., Guil, F., Serrano, D., and Pérez-García, J.M. 2024. Fine-scale collision risk mapping and validation with long-term mortality data reveal current and future wind energy development impact on sensitive species. Environmental Impact Assessment Review 104: 107339. doi:[10.1016/j.eiar.2023.107339](https://doi.org/10.1016/j.eiar.2023.107339).
+
 Barbato, M., Zampieri, C., D’Acunto, S., Pennino, M.G., Barausse, A., and Mazzoldi, C. 2023. Too young to die: Mapping nursery areas for early juveniles of the endangered sandbar shark (*Carcharhinus plumbeus*) to inform conservation in the Mediterranean Sea. Journal of Applied Ecology: 1365-2664.14494. doi:[10.1111/1365-2664.14494](https://doi.org/10.1111/1365-2664.14494).
 
 Monteiro, G.M., Djogbénou, L.S., Donnelly, M.J., and Sedda, L. 2023. Development and deployment of improved *Anopheles gambiae* s.l. field surveillance by adaptive spatial sampling design. bioRxiv 2023.06.16.545360; doi: https://doi.org/10.1101/2023.06.16.545360
