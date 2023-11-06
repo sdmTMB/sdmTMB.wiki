@@ -1,3 +1,7 @@
+Baker, K.D., Anderson, S.C., Mullowney, D.R.J., Walkusz, W., and Skanes, K.R. 2024. Moving away from a scale mismatch: Spatiotemporal modelling of striped shrimp (*Pandalus montagui*) density in Canada’s subarctic. Fisheries Research 270: 106898. doi:[10.1016/j.fishres.2023.106898](https://doi.org/10.1016/j.fishres.2023.106898).
+
+Blake, K., Anderson, S., Gleave, A., and Veríssimo, D. 2023. Impact on species’ online attention when named after celebrities. Conservation Biology. In press. doi:[10.1111/cobi.14184](https://doi.org/10.1111/cobi.14184).
+
 Morant, J., Arrondo, E., Sánchez-Zapata, J.A., Donázar, J.A., Margalida, A., Carrete, M., Blanco, G., Guil, F., Serrano, D., and Pérez-García, J.M. 2024. Fine-scale collision risk mapping and validation with long-term mortality data reveal current and future wind energy development impact on sensitive species. Environmental Impact Assessment Review 104: 107339. doi:[10.1016/j.eiar.2023.107339](https://doi.org/10.1016/j.eiar.2023.107339).
 
 Barbato, M., Zampieri, C., D’Acunto, S., Pennino, M.G., Barausse, A., and Mazzoldi, C. 2023. Too young to die: Mapping nursery areas for early juveniles of the endangered sandbar shark (*Carcharhinus plumbeus*) to inform conservation in the Mediterranean Sea. Journal of Applied Ecology: 1365-2664.14494. doi:[10.1111/1365-2664.14494](https://doi.org/10.1111/1365-2664.14494).
