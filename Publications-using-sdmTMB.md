@@ -1,3 +1,5 @@
+Zimmermann, F., Tengvall, J., Strand, H.K., Nedreaas, K., Thangstad, T.H., Husson, B., and Søvik, G. 2023. Fine-scale spatial variation of northern shrimp and Atlantic cod across three Norwegian fjord systems and implications for management. Estuarine, Coastal and Shelf Science 292: 108435. doi:[10.1016/j.ecss.2023.108435](https://doi.org/10.1016/j.ecss.2023.108435).
+
 Baker, K.D., Anderson, S.C., Mullowney, D.R.J., Walkusz, W., and Skanes, K.R. 2024. Moving away from a scale mismatch: Spatiotemporal modelling of striped shrimp (*Pandalus montagui*) density in Canada’s subarctic. Fisheries Research 270: 106898. doi:[10.1016/j.fishres.2023.106898](https://doi.org/10.1016/j.fishres.2023.106898).
 
 Blake, K., Anderson, S., Gleave, A., and Veríssimo, D. 2023. Impact on species’ online attention when named after celebrities. Conservation Biology. In press. doi:[10.1111/cobi.14184](https://doi.org/10.1111/cobi.14184).
