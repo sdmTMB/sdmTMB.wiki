@@ -1,3 +1,5 @@
+Frare, L. 2023. How is the queuing time for rent controlled apartments affected by the entry of a private housing agency. MSc. Thesis, University of Gothenburg, Sweden. https://gupea.ub.gu.se/handle/2077/77483
+
 van der Heever, G.M., Yemane, D., Leslie, R.W., van der Lingen, C.D., and Gibbons, M.J. 2023. Modeling and comparing the distributions and associations of two co-occurring catshark species off South Africa. Journal of Fish Biology. doi:[10.1111/jfb.15497](https://doi.org/10.1111/jfb.15497).
 
 Cardinale, M., Zimmermann, F., Søvik, G., Griffiths, C.A., Bergenius Nord, M., and Winker, H. 2023. Spatially explicit stock assessment uncovers sequential depletion of northern shrimp stock components in the North Sea. ICES Journal of Marine Science 80(7): 1868–1880. doi:[10.1093/icesjms/fsad111](https://doi.org/10.1093/icesjms/fsad111).
