@@ -1,3 +1,5 @@
+Nephin, J., Thompson, P.L., Anderson, S.C., Park, A.E., Rooper, C.N., Aulthouse, B., and Watson, J. 2023. Integrating disparate survey data in species distribution models demonstrate the need for robust model evaluation. Can. J. Fish. Aquat. Sci. In press. doi:[10.1139/cjfas-2022-0279](https://doi.org/10.1139/cjfas-2022-0279).
+
 Zimmermann, F., Tengvall, J., Strand, H.K., Nedreaas, K., Thangstad, T.H., Husson, B., and Søvik, G. 2023. Fine-scale spatial variation of northern shrimp and Atlantic cod across three Norwegian fjord systems and implications for management. Estuarine, Coastal and Shelf Science 292: 108435. doi:[10.1016/j.ecss.2023.108435](https://doi.org/10.1016/j.ecss.2023.108435).
 
 Baker, K.D., Anderson, S.C., Mullowney, D.R.J., Walkusz, W., and Skanes, K.R. 2024. Moving away from a scale mismatch: Spatiotemporal modelling of striped shrimp (*Pandalus montagui*) density in Canada’s subarctic. Fisheries Research 270: 106898. doi:[10.1016/j.fishres.2023.106898](https://doi.org/10.1016/j.fishres.2023.106898).
@@ -48,8 +50,6 @@ Latour, R.J., Gartland, J. and Peterson, C.D. 2022. Ontogenetic niche structure 
 Brodie, S., Smith, J.A., Muhling, B.A., Barnett, L.A., Carroll, G., Fiedler, P., Bograd, S.J., Hazen, E.L., Jacox, M.G., Andrews, K.S. and Barnes, C.L., 2022. Recommendations for quantifying and reducing uncertainty in climate projections of species distributions. Global Change Biology, 28(22), pp.6586-6601. https://doi.org/10.1111/gcb.16371
 
 Watson, J., Edwards, A. and Auger-Méthé, M., 2022. A statistical censoring approach accounts for hook competition in abundance indices from longline surveys. Canadian Journal of Fisheries and Aquatic Sciences. In press. https://doi.org/10.1139/cjfas-2022-0159
-
-Thompson, P.L., Nephin, J., Davies, S.C., Park, A.E., Lyons, D.A., Rooper, C.N., Pena, M.A., Christian, J.R., Hunter, K.L., Rubidge, E., and Holdsworth, A.M. 2022. Groundfish biodiversity change in northeast Pacific waters under projected warming and deoxygenation. bioRxiv 2022.05.04.490690. https://doi.org/10.1101/2022.05.04.490690.
 
 Ward, E.J., Barnett, L.A., Anderson, S.C., Commander, C.J. and Essington, T.E., 2022. Incorporating non-stationary spatial variability into dynamic species distribution models. ICES Journal of Marine Science, 79(9), pp.2422-2429. https://doi.org/10.1093/icesjms/fsac179
 
