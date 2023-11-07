@@ -1,3 +1,5 @@
+Cardinale, M., Zimmermann, F., Søvik, G., Griffiths, C.A., Bergenius Nord, M., and Winker, H. 2023. Spatially explicit stock assessment uncovers sequential depletion of northern shrimp stock components in the North Sea. ICES Journal of Marine Science 80(7): 1868–1880. doi:[10.1093/icesjms/fsad111](https://doi.org/10.1093/icesjms/fsad111).
+
 Asciutto, E., Maioli, F., Manfredi, C., Anibaldi, A., Cimini, J., Isailović, I., Marčeta, B., and Casini, M. 2023. Spatio-temporal patterns of whiting (Merlangius merlangus) in the Adriatic Sea under environmental forcing. bioRxiv 2023.08.01.551447. doi:[10.1101/2023.08.01.551447](https://doi.org/10.1101/2023.08.01.551447).
 
 Yalcin, S., Anderson, S.C., Regular, P.M., and English, P.A. 2023. Exploring the limits of spatiotemporal and design-based index standardization under reduced survey coverage. ICES Journal of Marine Science: fsad155. doi:[10.1093/icesjms/fsad155](https://doi.org/10.1093/icesjms/fsad155).
