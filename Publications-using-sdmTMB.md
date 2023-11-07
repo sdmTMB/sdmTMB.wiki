@@ -1,3 +1,5 @@
+Asciutto, E., Maioli, F., Manfredi, C., Anibaldi, A., Cimini, J., Isailović, I., Marčeta, B., and Casini, M. 2023. Spatio-temporal patterns of whiting (Merlangius merlangus) in the Adriatic Sea under environmental forcing. bioRxiv 2023.08.01.551447. doi:[10.1101/2023.08.01.551447](https://doi.org/10.1101/2023.08.01.551447).
+
 Yalcin, S., Anderson, S.C., Regular, P.M., and English, P.A. 2023. Exploring the limits of spatiotemporal and design-based index standardization under reduced survey coverage. ICES Journal of Marine Science: fsad155. doi:[10.1093/icesjms/fsad155](https://doi.org/10.1093/icesjms/fsad155).
 
 Nephin, J., Thompson, P.L., Anderson, S.C., Park, A.E., Rooper, C.N., Aulthouse, B., and Watson, J. 2023. Integrating disparate survey data in species distribution models demonstrate the need for robust model evaluation. Can. J. Fish. Aquat. Sci. In press. doi:[10.1139/cjfas-2022-0279](https://doi.org/10.1139/cjfas-2022-0279).
