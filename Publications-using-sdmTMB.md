@@ -1,3 +1,5 @@
+English, P.A., Picco, C. M., Edwards, J.C., Haggarty, D.R., Forrest, R.E., & Anderson, S.C. 2023. Spatial restrictions hinder avoidance of choke species in an Indigenous rights-based fishery. People and Nature. In press. doi:[10.1002/pan3.10554](https://doi.org/10.1002/pan3.10554)
+
 Frare, L. 2023. How is the queuing time for rent controlled apartments affected by the entry of a private housing agency. MSc. Thesis, University of Gothenburg, Sweden. https://gupea.ub.gu.se/handle/2077/77483
 
 van der Heever, G.M., Yemane, D., Leslie, R.W., van der Lingen, C.D., and Gibbons, M.J. 2023. Modeling and comparing the distributions and associations of two co-occurring catshark species off South Africa. Journal of Fish Biology. doi:[10.1111/jfb.15497](https://doi.org/10.1111/jfb.15497).
