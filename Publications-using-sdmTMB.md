@@ -1,3 +1,5 @@
+Panzeri, D., Russo, T., Arneri, E., Carlucci, R., Cossarini, G., Isajlović, I., Krstulović Šifner, S., Manfredi, C., Masnadi, F., Reale, M., Scarcella, G., Solidoro, C., Spedicato, M.T., Vrgoč, N., Zupa, W., and Libralato, S. 2023. Identifying priority areas for spatial management of mixed fisheries using ensemble of multi-species distribution models. Fish and Fisheries. In press. doi:[10.1111/faf.12802](https://doi.org/10.1111/faf.12802).
+
 English, P.A., Picco, C. M., Edwards, J.C., Haggarty, D.R., Forrest, R.E., & Anderson, S.C. 2023. Spatial restrictions hinder avoidance of choke species in an Indigenous rights-based fishery. People and Nature. In press. doi:[10.1002/pan3.10554](https://doi.org/10.1002/pan3.10554)
 
 Frare, L. 2023. How is the queuing time for rent controlled apartments affected by the entry of a private housing agency. MSc. Thesis, University of Gothenburg, Sweden. https://gupea.ub.gu.se/handle/2077/77483
