@@ -1,3 +1,5 @@
+Gilman, E., and Chaloupka, M. 2024. Evidence from interpretable machine learning to inform spatial management of Palau’s tuna fisheries. Ecosphere 15(2): e4751. doi:[10.1002/ecs2.4751](https://doi.org/10.1002/ecs2.4751).
+
 Cristiani, J., Rubidge, E.M., Thompson, P.L., Robb, C., Lewis, M.H.-, and O’Connor, M.I. 2023. Quantifying marine larval dispersal to assess MPA network connectivity and inform future national and transboundary planning efforts. bioRxiv. doi:[10.1101/2023.05.01.538971](https://doi.org/10.1101/2023.05.01.538971).
 
 Rovellini, A., Punt, A.E., Bryan, M.D., Kaplan, I.C., Dorn, M.W., Aydin, K., Fulton, E.A., Alglave, B., Baker, M.R., Carroll, G., Ferriss, B.E., Haltuch, M.A., Hayes, A.L., Hermann, A.J., Hernvann, P.-Y., Holsman, K.K., Liu, O.R., McHuron, E., Morzaria-Luna, H.N., Moss, J., Surma, S., and Weise, M.T. 2024. Linking climate stressors to ecological processes in ecosystem models, with a case study from the Gulf of Alaska. ICES Journal of Marine Science: fsae002. doi:[10.1093/icesjms/fsae002](https://doi.org/10.1093/icesjms/fsae002).
