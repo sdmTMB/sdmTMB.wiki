@@ -1,3 +1,5 @@
+Anderson, S.C., English, P.A., Gale, K.S.P., Haggarty, D.R., Robb, C.K., Rubidge, E.M., and Thompson, P.L. 2024. Impacts on population indices if scientific surveys are excluded from marine protected areas. ICES Journal of Marine Science: fsae009. doi:[10.1093/icesjms/fsae009](https://doi.org/10.1093/icesjms/fsae009).
+
 Gilman, E., and Chaloupka, M. 2024. Evidence from interpretable machine learning to inform spatial management of Palau’s tuna fisheries. Ecosphere 15(2): e4751. doi:[10.1002/ecs2.4751](https://doi.org/10.1002/ecs2.4751).
 
 Cristiani, J., Rubidge, E.M., Thompson, P.L., Robb, C., Lewis, M.H.-, and O’Connor, M.I. 2023. Quantifying marine larval dispersal to assess MPA network connectivity and inform future national and transboundary planning efforts. bioRxiv. doi:[10.1101/2023.05.01.538971](https://doi.org/10.1101/2023.05.01.538971).
