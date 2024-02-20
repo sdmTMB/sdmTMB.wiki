@@ -1,3 +1,5 @@
+Rubidge, E.M., Robb, C.K., Thompson, P.L., McDougall, C., Bodtker, K.M., Gale, K.S.P., Ban, S., Tayler Brown, K.H., Sahanatien, V., Ouchi, S., Friesen, S.K., Ban, N.C., Hunter, K.L., Pena, A., Holdsworth, A., and Martone, R. 2024. Evaluating the design of the first marine protected area network in Pacific Canada under a changing climate. FACETS 9: 1–18. doi:[10.1139/facets-2023-0126](https://doi.org/10.1139/facets-2023-0126).
+
 Anderson, S.C., English, P.A., Gale, K.S.P., Haggarty, D.R., Robb, C.K., Rubidge, E.M., and Thompson, P.L. 2024. Impacts on population indices if scientific surveys are excluded from marine protected areas. ICES Journal of Marine Science: fsae009. doi:[10.1093/icesjms/fsae009](https://doi.org/10.1093/icesjms/fsae009).
 
 Gilman, E., and Chaloupka, M. 2024. Evidence from interpretable machine learning to inform spatial management of Palau’s tuna fisheries. Ecosphere 15(2): e4751. doi:[10.1002/ecs2.4751](https://doi.org/10.1002/ecs2.4751).
