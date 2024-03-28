@@ -1,3 +1,5 @@
+Tengvall, J., Søvik, G., Enberg, K., Lindstrøm, U., Strand, M., Pedersen, T., Strand, H.K., and Zimmermann, F. 2024. Fine‐scale diet data reveal spatial variation in predator–prey interactions in Norwegian fjords. Journal of Applied Ecology: 1365-2664.14603. doi:[10.1111/1365-2664.14603](https://doi.org/10.1111/1365-2664.14603).
+
 Rubidge, E.M., Robb, C.K., Thompson, P.L., McDougall, C., Bodtker, K.M., Gale, K.S.P., Ban, S., Tayler Brown, K.H., Sahanatien, V., Ouchi, S., Friesen, S.K., Ban, N.C., Hunter, K.L., Pena, A., Holdsworth, A., and Martone, R. 2024. Evaluating the design of the first marine protected area network in Pacific Canada under a changing climate. FACETS 9: 1–18. doi:[10.1139/facets-2023-0126](https://doi.org/10.1139/facets-2023-0126).
 
 Anderson, S.C., English, P.A., Gale, K.S.P., Haggarty, D.R., Robb, C.K., Rubidge, E.M., and Thompson, P.L. 2024. Impacts on population indices if scientific surveys are excluded from marine protected areas. ICES Journal of Marine Science: fsae009. doi:[10.1093/icesjms/fsae009](https://doi.org/10.1093/icesjms/fsae009).
@@ -7,6 +9,8 @@ Gilman, E., and Chaloupka, M. 2024. Evidence from interpretable machine learning
 Cristiani, J., Rubidge, E.M., Thompson, P.L., Robb, C., Lewis, M.H.-, and O’Connor, M.I. 2023. Quantifying marine larval dispersal to assess MPA network connectivity and inform future national and transboundary planning efforts. bioRxiv. doi:[10.1101/2023.05.01.538971](https://doi.org/10.1101/2023.05.01.538971).
 
 Rovellini, A., Punt, A.E., Bryan, M.D., Kaplan, I.C., Dorn, M.W., Aydin, K., Fulton, E.A., Alglave, B., Baker, M.R., Carroll, G., Ferriss, B.E., Haltuch, M.A., Hayes, A.L., Hermann, A.J., Hernvann, P.-Y., Holsman, K.K., Liu, O.R., McHuron, E., Morzaria-Luna, H.N., Moss, J., Surma, S., and Weise, M.T. 2024. Linking climate stressors to ecological processes in ecosystem models, with a case study from the Gulf of Alaska. ICES Journal of Marine Science: fsae002. doi:[10.1093/icesjms/fsae002](https://doi.org/10.1093/icesjms/fsae002).
+
+Babcock, E.A., Harford, W.J., Gedamke, T., Anderson, S.C., and Goodyear, C.P. 2023. Simulation-testing model-based and design-based bycatch estimators. Collect. Vol. Sci. Pap. ICCAT 80(6): 51–79. [PDF](https://www.iccat.int/Documents/CVSP/CV080_2023/n_6/CV080060051.pdf)
 
 Panzeri, D., Russo, T., Arneri, E., Carlucci, R., Cossarini, G., Isajlović, I., Krstulović Šifner, S., Manfredi, C., Masnadi, F., Reale, M., Scarcella, G., Solidoro, C., Spedicato, M.T., Vrgoč, N., Zupa, W., and Libralato, S. 2023. Identifying priority areas for spatial management of mixed fisheries using ensemble of multi-species distribution models. Fish and Fisheries. In press. doi:[10.1111/faf.12802](https://doi.org/10.1111/faf.12802).
 
