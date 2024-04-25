@@ -1,6 +1,6 @@
 Hebert, N.E., Sameoto, J.A., Keith, D.M., Barrett, M.A., Brown, C.J., and Mills Flemming, J. 2024. Comparing spatiotemporal species distribution models: A case study of a Scotian Shelf sea cucumber (*Cucumaria frondosa*). Ecosphere 15(4): e4822. doi:[10.1002/ecs2.4822](https://doi.org/10.1002/ecs2.4822).
 
-Thompson, P.L., and Neville, C.M. 2024. Spatial estimates of juvenile Pacific salmon (Oncorhynchus spp.) abundance in the Strait of Georgia. Canadian Technical Report of Fisheries and Aquatic Sciences 3597. [URL](mhttps://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/4123408x.pdf).
+Thompson, P.L., and Neville, C.M. 2024. Spatial estimates of juvenile Pacific salmon (Oncorhynchus spp.) abundance in the Strait of Georgia. Canadian Technical Report of Fisheries and Aquatic Sciences 3597. [URL](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/4123408x.pdf).
 
 Tengvall, J., Søvik, G., Enberg, K., Lindstrøm, U., Strand, M., Pedersen, T., Strand, H.K., and Zimmermann, F. 2024. Fine‐scale diet data reveal spatial variation in predator–prey interactions in Norwegian fjords. Journal of Applied Ecology: 1365-2664.14603. doi:[10.1111/1365-2664.14603](https://doi.org/10.1111/1365-2664.14603).
 
