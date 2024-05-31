@@ -2,6 +2,8 @@ Lindmark, M., Ohlberger, J., and Gårdmark, A. 2024, May 9. Stronger effect of t
 
 Bass, A., Anderson, S., Bateman, A., Connors, B., Peña, M., Li, S., Kaukinen, K., Patterson, D., Hinch, S., and Miller, K. 2024. Intrinsic and extrinsic factors associated with the spatio-temporal distribution of infectious agents in early marine Chinook and coho salmon. Mar. Ecol. Prog. Ser. 736: 107–127. doi:[10.3354/meps14581](https://doi.org/10.3354/meps14581).
 
+Riekkola, L., Liu, O.R., Ward, E.J., Holland, D.S., Feist, B.E., and Samhouri, J.F. 2024. Modeling the spatiotemporal patterns and drivers of Dungeness crab fishing effort to inform whale entanglement risk mitigation on the U.S. West Coast. Journal of Environmental Management 351: 119735. doi:[10.1016/j.jenvman.2023.119735](https://doi.org/10.1016/j.jenvman.2023.119735).
+
 Olin, A.B., Bergström, U., Bodin, Ö., Sundblad, G., Eriksson, B.K., Erlandsson, M., Fredriksson, R., and Eklöf, J.S. 2024. Predation and spatial connectivity interact to shape ecosystem resilience to an ongoing regime shift. Nat Commun 15(1): 1304. doi:[10.1038/s41467-024-45713-1](https://doi.org/10.1038/s41467-024-45713-1).
 
 O’Brien, K.A., Cortés, E., Driggers III, W.B., Frazier, B.S., and Latour, R.J. 2024. Niche structure and habitat shifts for coastal sharks of the US Southeast Atlantic and Gulf of Mexico. Fisheries Oceanography. In press. e12676. doi:[10.1111/fog.12676](https://doi.org/10.1111/fog.12676).
