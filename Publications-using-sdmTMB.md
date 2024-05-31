@@ -1,4 +1,4 @@
-Rosa, J.O., Soares, J.R.S., and Fernandes, O.A. 2024. Harvest load transfer sites influence sugarcane billbug (*Coleoptera: Curculionidae*) spatiotemporal injury in sugarcane. Pest Management Science 80(4): 1771–1778. doi:[10.1002/ps.7912](https://doi.org/10.1002/ps.7912).
+Rosa, J.O., Soares, J.R.S., and Fernandes, O.A. 2024. Harvest load transfer sites influence sugarcane billbug (Coleoptera: Curculionidae) spatiotemporal injury in sugarcane. Pest Management Science 80(4): 1771–1778. doi:[10.1002/ps.7912](https://doi.org/10.1002/ps.7912).
 
 Lindmark, M., Ohlberger, J., and Gårdmark, A. 2024, May 9. Stronger effect of temperature on body growth in cool than in warm populations suggests lack of local adaptation. bioRxiv. doi:[10.1101/2024.01.17.575983](https://doi.org/10.1101/2024.01.17.575983).
 
