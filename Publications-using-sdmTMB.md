@@ -1,5 +1,7 @@
 Bass, A., Anderson, S., Bateman, A., Connors, B., Peña, M., Li, S., Kaukinen, K., Patterson, D., Hinch, S., and Miller, K. 2024. Intrinsic and extrinsic factors associated with the spatio-temporal distribution of infectious agents in early marine Chinook and coho salmon. Mar. Ecol. Prog. Ser. 736: 107–127. doi:[10.3354/meps14581](https://doi.org/10.3354/meps14581).
 
+Olin, A.B., Bergström, U., Bodin, Ö., Sundblad, G., Eriksson, B.K., Erlandsson, M., Fredriksson, R., and Eklöf, J.S. 2024. Predation and spatial connectivity interact to shape ecosystem resilience to an ongoing regime shift. Nat Commun 15(1): 1304. doi:[10.1038/s41467-024-45713-1](https://doi.org/10.1038/s41467-024-45713-1).
+
 O’Brien, K.A., Cortés, E., Driggers III, W.B., Frazier, B.S., and Latour, R.J. 2024. Niche structure and habitat shifts for coastal sharks of the US Southeast Atlantic and Gulf of Mexico. Fisheries Oceanography. In press. e12676. doi:[10.1111/fog.12676](https://doi.org/10.1111/fog.12676).
 
 Perelman, J.N., Tanaka, K.R., Suca, J.J., Oliver, T.A., and Gajdzik, L. 2024. Modeling tools to help assess the distribution of priority reef fish species for jurisdictional coral reef fishery management plans in Guam. doi:[10.25923/v50k-pc85](https://doi.org/10.25923/v50k-pc85).
