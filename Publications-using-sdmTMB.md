@@ -1,3 +1,17 @@
+Bass, A., Anderson, S., Bateman, A., Connors, B., Peña, M., Li, S., Kaukinen, K., Patterson, D., Hinch, S., and Miller, K. 2024. Intrinsic and extrinsic factors associated with the spatio-temporal distribution of infectious agents in early marine Chinook and coho salmon. Mar. Ecol. Prog. Ser. 736: 107–127. doi:[10.3354/meps14581](https://doi.org/10.3354/meps14581).
+
+Perelman, J.N., Tanaka, K.R., Suca, J.J., Oliver, T.A., and Gajdzik, L. 2024. Modeling tools to help assess the distribution of priority reef fish species for jurisdictional coral reef fishery management plans in Guam. doi:[10.25923/v50k-pc85](https://doi.org/10.25923/v50k-pc85).
+
+Ruiz-Diaz, R., Pennino, M.G., Fisher, J.A.D., and Eddy, T.D. 2024. Decadal changes in biomass and distribution of key fisheries species on Newfoundland’s Grand Banks. PLOS ONE 19(4): e0300311. Public Library of Science. doi:[10.1371/journal.pone.0300311](https://doi.org/10.1371/journal.pone.0300311).
+
+Pan, K., Marshall, L., de Snoo, G.R., and Biesmeijer, J.C. (2024). Dutch landscapes have lost insect-pollinated plants over the past 87 years. Journal of Applied Ecology. In press. doi:[10.1111/1365-2664.14649](https://doi.org/10.1111/1365-2664.14649).
+
+Mullowney, D., Baker, K., Pantin, J., Coffey, W., Lefort, K., and Morrissey, K. 2024. Merits of Multi-Indicator Precautionary Approach Management in a Male-Only Crab Fishery. Fishes 9(5): 187. doi:[10.3390/fishes9050187](https://doi.org/10.3390/fishes9050187).
+
+Panzeri, D., Reale, M., Cossarini, G., Salon, S., Carlucci, R., Spedicato, M.T., Zupa, W., Vrgoč, N., and Libralato, S. 2024. Future distribution of demersal species in a warming Mediterranean sub-basin. Front. Mar. Sci. 11. doi:[10.3389/fmars.2024.1308325](https://doi.org/10.3389/fmars.2024.1308325).
+
+Wan, Y., Zhang, C., Xu, B., Xue, Y., Ren, Y., and Ji, Y. 2024. Which aspect of functional diversity shapes ecosystem functioning in exploited marine demersal fish community? Ecological Indicators 163: 112083. doi:[10.1016/j.ecolind.2024.112083](https://doi.org/10.1016/j.ecolind.2024.112083).
+
 Hebert, N.E., Sameoto, J.A., Keith, D.M., Barrett, M.A., Brown, C.J., and Mills Flemming, J. 2024. Comparing spatiotemporal species distribution models: A case study of a Scotian Shelf sea cucumber (*Cucumaria frondosa*). Ecosphere 15(4): e4822. doi:[10.1002/ecs2.4822](https://doi.org/10.1002/ecs2.4822).
 
 Thompson, P.L., and Neville, C.M. 2024. Spatial estimates of juvenile Pacific salmon (Oncorhynchus spp.) abundance in the Strait of Georgia. Canadian Technical Report of Fisheries and Aquatic Sciences 3597. [URL](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/4123408x.pdf).
