@@ -1,3 +1,5 @@
+Lindmark, M., Ohlberger, J., and Gårdmark, A. 2024, May 9. Stronger effect of temperature on body growth in cool than in warm populations suggests lack of local adaptation. bioRxiv. doi:[10.1101/2024.01.17.575983](https://doi.org/10.1101/2024.01.17.575983).
+
 Bass, A., Anderson, S., Bateman, A., Connors, B., Peña, M., Li, S., Kaukinen, K., Patterson, D., Hinch, S., and Miller, K. 2024. Intrinsic and extrinsic factors associated with the spatio-temporal distribution of infectious agents in early marine Chinook and coho salmon. Mar. Ecol. Prog. Ser. 736: 107–127. doi:[10.3354/meps14581](https://doi.org/10.3354/meps14581).
 
 Olin, A.B., Bergström, U., Bodin, Ö., Sundblad, G., Eriksson, B.K., Erlandsson, M., Fredriksson, R., and Eklöf, J.S. 2024. Predation and spatial connectivity interact to shape ecosystem resilience to an ongoing regime shift. Nat Commun 15(1): 1304. doi:[10.1038/s41467-024-45713-1](https://doi.org/10.1038/s41467-024-45713-1).
