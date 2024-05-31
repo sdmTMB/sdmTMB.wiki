@@ -1,5 +1,7 @@
 Bass, A., Anderson, S., Bateman, A., Connors, B., Peña, M., Li, S., Kaukinen, K., Patterson, D., Hinch, S., and Miller, K. 2024. Intrinsic and extrinsic factors associated with the spatio-temporal distribution of infectious agents in early marine Chinook and coho salmon. Mar. Ecol. Prog. Ser. 736: 107–127. doi:[10.3354/meps14581](https://doi.org/10.3354/meps14581).
 
+O’Brien, K.A., Cortés, E., Driggers III, W.B., Frazier, B.S., and Latour, R.J. 2024. Niche structure and habitat shifts for coastal sharks of the US Southeast Atlantic and Gulf of Mexico. Fisheries Oceanography. In press. e12676. doi:[10.1111/fog.12676](https://doi.org/10.1111/fog.12676).
+
 Perelman, J.N., Tanaka, K.R., Suca, J.J., Oliver, T.A., and Gajdzik, L. 2024. Modeling tools to help assess the distribution of priority reef fish species for jurisdictional coral reef fishery management plans in Guam. doi:[10.25923/v50k-pc85](https://doi.org/10.25923/v50k-pc85).
 
 Ruiz-Diaz, R., Pennino, M.G., Fisher, J.A.D., and Eddy, T.D. 2024. Decadal changes in biomass and distribution of key fisheries species on Newfoundland’s Grand Banks. PLOS ONE 19(4): e0300311. Public Library of Science. doi:[10.1371/journal.pone.0300311](https://doi.org/10.1371/journal.pone.0300311).
