@@ -1,3 +1,5 @@
+Fordham, D.A., Brown, S.C., Canteri, E., Austin, J.J., Lomolino, M.V., Haythorne, S., Armstrong, E., Bocherens, H., Manica, A., Rey-Iglesia, A., Rahbek, C., Nogués-Bravo, D., and Lorenzen, E.D. 2024. 52,000 years of woolly rhinoceros population dynamics reveal extinction mechanisms. Proc. Natl. Acad. Sci. U.S.A. 121(24): e2316419121. doi:[10.1073/pnas.2316419121](https://doi.org/10.1073/pnas.2316419121).
+
 Rosa, J.O., Soares, J.R.S., and Fernandes, O.A. 2024. Harvest load transfer sites influence sugarcane billbug (Coleoptera: Curculionidae) spatiotemporal injury in sugarcane. Pest Management Science 80(4): 1771–1778. doi:[10.1002/ps.7912](https://doi.org/10.1002/ps.7912).
 
 Lindmark, M., Ohlberger, J., and Gårdmark, A. 2024, May 9. Stronger effect of temperature on body growth in cool than in warm populations suggests lack of local adaptation. bioRxiv. doi:[10.1101/2024.01.17.575983](https://doi.org/10.1101/2024.01.17.575983).
