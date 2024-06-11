@@ -1,3 +1,5 @@
+Knief, U., Müller, I.A., Stryjewski, K.F., Metzler, D., Sorenson, M.D., and Wolf, J.B.W. 2024. Evolution of Chromosomal Inversions across an Avian Radiation. Molecular Biology and Evolution 41(6): msae092. doi:[10.1093/molbev/msae092](https://doi.org/10.1093/molbev/msae092).
+
 Fordham, D.A., Brown, S.C., Canteri, E., Austin, J.J., Lomolino, M.V., Haythorne, S., Armstrong, E., Bocherens, H., Manica, A., Rey-Iglesia, A., Rahbek, C., Nogués-Bravo, D., and Lorenzen, E.D. 2024. 52,000 years of woolly rhinoceros population dynamics reveal extinction mechanisms. Proc. Natl. Acad. Sci. U.S.A. 121(24): e2316419121. doi:[10.1073/pnas.2316419121](https://doi.org/10.1073/pnas.2316419121).
 
 Rosa, J.O., Soares, J.R.S., and Fernandes, O.A. 2024. Harvest load transfer sites influence sugarcane billbug (Coleoptera: Curculionidae) spatiotemporal injury in sugarcane. Pest Management Science 80(4): 1771–1778. doi:[10.1002/ps.7912](https://doi.org/10.1002/ps.7912).
