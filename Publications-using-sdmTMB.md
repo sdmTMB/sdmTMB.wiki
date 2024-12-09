@@ -1,3 +1,7 @@
+Proudfoot, B., Thompson, P.L., Vaidyanathan, T. and Robb, C.K. 2024. Spatial estimates of Blue Shark,
+Salmon Shark, Pacific Sleeper Shark and Bluntnose Sixgill Shark presence in British Columbia.
+Can. Tech. Rep. Fish. Aquat. Sci. 3600: vi + 27 p. ([PDF](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41251593.pdf))
+
 Knief, U., Müller, I.A., Stryjewski, K.F., Metzler, D., Sorenson, M.D., and Wolf, J.B.W. 2024. Evolution of Chromosomal Inversions across an Avian Radiation. Molecular Biology and Evolution 41(6): msae092. doi:[10.1093/molbev/msae092](https://doi.org/10.1093/molbev/msae092).
 
 Fordham, D.A., Brown, S.C., Canteri, E., Austin, J.J., Lomolino, M.V., Haythorne, S., Armstrong, E., Bocherens, H., Manica, A., Rey-Iglesia, A., Rahbek, C., Nogués-Bravo, D., and Lorenzen, E.D. 2024. 52,000 years of woolly rhinoceros population dynamics reveal extinction mechanisms. Proc. Natl. Acad. Sci. U.S.A. 121(24): e2316419121. doi:[10.1073/pnas.2316419121](https://doi.org/10.1073/pnas.2316419121).
