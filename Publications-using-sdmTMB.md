@@ -1,3 +1,5 @@
+Indivero, J., Anderson, S.C., Barnett, L.A.K., Essington, T.E., and Ward, E.J. (n.d.). Estimating a physiological threshold to oxygen and temperature from marine monitoring data reveals challenges and opportunities for forecasting distribution shifts. Ecography 2024: e07413. doi:[10.1111/ecog.07413](https://doi.org/10.1111/ecog.07413).
+
 Proudfoot, B., Thompson, P.L., Vaidyanathan, T. and Robb, C.K. 2024. Spatial estimates of Blue Shark,
 Salmon Shark, Pacific Sleeper Shark and Bluntnose Sixgill Shark presence in British Columbia.
 Can. Tech. Rep. Fish. Aquat. Sci. 3600: vi + 27 p. ([PDF](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41251593.pdf))
