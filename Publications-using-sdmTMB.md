@@ -1,6 +1,14 @@
+Jonas, L., Brommer, J.E., Jung, M., Baláž, M., Borg, J.J., Božič, L., Clausen, P., Deroux, A., Devos, K., Domșa, C., Faragó, S., Fitzgerald, N., Georgiev, V., Haas, F., Hornman, M., Ieronymidou, C., Langendoen, T., Lehikoinen, A.S., Lindner, K., Luigujõe, L., Meissner, W., Mikuska, T., Molina, B., Moniz, F., Musilová, Z., Portolou, D., Quaintenne, G., Rantanen, J., Šniaukšta, L., Stīpniece, A., Teufelbauer, N., Zenatello, M., and Gaget, E. 2025. Interactions between climate warming and management actions determining bird community change in protected areas. Biological Conservation 308: 111213. doi:[10.1016/j.biocon.2025.111213](https://doi.org/10.1016/j.biocon.2025.111213).
+
+Dunic, J.C., Conner, J., Anderson, S.C., and Thorson, J.T. 2025. The generalized gamma is a flexible distribution that outperforms alternatives when modelling catch rate data. ICES Journal of Marine Science 82(4): fsaf040. doi:[10.1093/icesjms/fsaf040](https://doi.org/10.1093/icesjms/fsaf040).
+
+Jarvis Mason, E.T., Watson, W., Ward, E.J., Thompson, A.R., and Semmens, B.X. 2025. Environment-driven trends in larval abundance predict fishery recruitment in two saltwater basses. ICES Journal of Marine Science 82(2): fsae196. doi:[10.1093/icesjms/fsae196](https://doi.org/10.1093/icesjms/fsae196).
+
 Freshwater, C., and King, J. 2024. Seasonal variability in condition and spatial distribution of Chinook Salmon: Implications for ecosystem-based management. Transactions of the American Fisheries Society 153(6): 859–877. doi:[10.1002/tafs.10495](https://doi.org/10.1002/tafs.10495).
 
-Indivero, J., Anderson, S.C., Barnett, L.A.K., Essington, T.E., and Ward, E.J. (n.d.). Estimating a physiological threshold to oxygen and temperature from marine monitoring data reveals challenges and opportunities for forecasting distribution shifts. Ecography 2024: e07413. doi:[10.1111/ecog.07413](https://doi.org/10.1111/ecog.07413).
+Indivero, J., Anderson, S.C., Barnett, L.A.K., Essington, T.E., and Ward, E.J. 2025. Estimating a physiological threshold to oxygen and temperature from marine monitoring data reveals challenges and opportunities for forecasting distribution shifts. Ecography 2025(e07413). doi:[10.1111/ecog.07413](https://doi.org/10.1111/ecog.07413).
+
+Schooler, S.L., Svoboda, N.J., Kellner, K.F., Pu, G., Finnegan, S.P., and Belant, J.L. 2024. Variable spatiotemporal ungulate behavioral response to predation risk. Ecosphere 15(10): e70041. doi:[10.1002/ecs2.70041](https://doi.org/10.1002/ecs2.70041).
 
 Ward, E.J., Anderson, S.C., Barnett, L.A.K., English, P.A., Berger, H.M., Commander, C.J.C., Essington, T.E., Harvey, C.J., Hunsicker, M.E., Jacox, M.G., Johnson, K.F., Large, S., Liu, O.R., Richerson, K.E., Samhouri, J.F., Siedlecki, S.A., Shelton, A.O., Somers, K.A., and Watson, J.T. 2024. Win, lose, or draw: Evaluating dynamic thermal niches of northeast Pacific groundfish. PLOS Climate 3(11): e0000454. doi:[10.1371/journal.pclm.0000454](https://doi.org/10.1371/journal.pclm.0000454).
 
