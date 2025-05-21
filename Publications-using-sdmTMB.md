@@ -557,7 +557,7 @@ disturbances on carbon cycling in northern catchments*. PhD Thesis.
 University of Cambridge. <https://doi.org/10.17863/CAM.96997>
 
 Katzenberger, J. K. (2021). *Habitat use and population viability of the
-Red Kite (*Milvus\* *Milvus*) in Germany\*. PhD Thesis.
+Red Kite (Milvus milvus) in Germany*. PhD Thesis.
 Georg-August-University Göttingen.
 <https://doi.org/10.53846/goediss-8583>
 
